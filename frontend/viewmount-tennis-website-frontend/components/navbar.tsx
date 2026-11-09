@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import Image from "next/image";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -9,7 +10,7 @@ export default function Navbar() {
   const links = [
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
-    { label: "Pricing", href: "/pricing" },
+    //{ label: "Pricing", href: "/pricing" },
     { label: "Instructors", href: "/instructors" },
     { label: "Events", href: "/events" },
     { label: "Lessons", href: "/lessons" },
@@ -19,8 +20,14 @@ export default function Navbar() {
     <nav className="bg-green-200 text-green-900">
       {/* Mobile navigation header */}
       <div className="flex items-center justify-between p-4 md:hidden">
-        <Link href="/" className="text-lg font-bold">
-          Viewmount Tennis
+        <Link href="/" className="flex items-center">
+        <Image
+        src="/images/Viewmount.jpg"
+        alt="Viewmount Tennis logo"
+        width={200}
+        height={75}
+        className="h-auto w-auto"
+        />
         </Link>
 
         <button
@@ -39,6 +46,15 @@ export default function Navbar() {
 
       {/* Desktop navigation */}
       <ul className="hidden flex-wrap justify-center gap-6 p-4 md:flex">
+        <Link href="/" className="flex items-center">
+        <Image
+        src="/images/Viewmount.jpg"
+        alt="Viewmount Tennis logo"
+        width={200}
+        height={75}
+        className="h-auto w-auto"
+        />
+        </Link>
         {links.map((link) => (
           <li key={link.href}>
             <Link
