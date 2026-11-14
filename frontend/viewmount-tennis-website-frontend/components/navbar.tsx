@@ -11,7 +11,7 @@ export default function Navbar() {
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     //{ label: "Pricing", href: "/pricing" },
-    { label: "Instructors", href: "/instructors" },
+    //{ label: "Instructors", href: "/instructors" },
     { label: "Events", href: "/events" },
     { label: "Lessons", href: "/lessons" },
   ];
