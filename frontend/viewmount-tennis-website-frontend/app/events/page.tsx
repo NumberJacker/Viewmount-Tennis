@@ -1,11 +1,11 @@
 import { generateHTML } from "@tiptap/html";
 import StarterKit from "@tiptap/starter-kit";
 import Image from "@tiptap/extension-image";
-import { createClient } from "@/lib/supabase/client";
+import { createClient } from "@/lib/supabase/server";
 import { TableKit } from "@tiptap/extension-table";
 
 export default async function Events() {
-  const supabase = createClient();
+  const supabase = await createClient();
   const { data, error } = await supabase
   .from("pages")
   .select("content")
